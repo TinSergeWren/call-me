@@ -266,3 +266,9 @@ bun run dev
 ## License
 
 MIT
+
+
+---
+Crafted with ❤️.
+If this project solves a problem for you, kindly leave a ⭐.
+[![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
